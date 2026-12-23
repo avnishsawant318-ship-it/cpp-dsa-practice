@@ -3,7 +3,7 @@ using namespace std;
  void binary_search(int arr[],int n,int target){
         int low=0,high=6;
     while(low<=high){
-        int mid=(low+high)/2;
+        int mid = low + (high - low)/2 ;
         if(arr[mid]==target){
             cout<<"Element is found at "<<mid<<" index"<<endl;
             return;
